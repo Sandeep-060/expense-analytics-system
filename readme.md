@@ -153,7 +153,7 @@ Table: expenses
 
 Clone the repository:
 ``` bash
-git clone https://github.com/sandeep-1706/expense-analytics-system.git
+git clone https://github.com/Sandeep-060/expense-analytics-system.git
 ```
 
 Move into project directory:
