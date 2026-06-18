@@ -102,7 +102,7 @@ reports/Expense_Report.pdf
 ---
 
 ## Project Structure
-
+``` bash
 expense_analytics_system/
 
 ├── database/
@@ -130,7 +130,7 @@ expense_analytics_system/
 ├── .env
 ├── main.py
 └── requirements.txt
-
+```
 ---
 
 ## Database Schema
@@ -153,12 +153,12 @@ Table: expenses
 
 Clone the repository:
 ``` bash
-git clone <repository-url>
+git clone https://github.com/sandeep-1706/expense-analytics-system.git
 ```
 
 Move into project directory:
 ```bash
-cd expense_analytics_system
+cd expense-analytics-system
 ```
 Create virtual environment:
 ```bash
