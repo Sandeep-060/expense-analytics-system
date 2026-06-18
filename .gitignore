@@ -1,0 +1,13 @@
+.env
+
+venv/
+eas_env/
+
+__pycache__/
+*.pyc
+
+charts/
+exports/
+reports/
+
+.vscode/
